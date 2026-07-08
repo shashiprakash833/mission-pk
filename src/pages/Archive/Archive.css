@@ -1,0 +1,61 @@
+.archive-page-root {
+  background-color: var(--color-black);
+}
+
+.archive-header-block {
+  margin-bottom: var(--spacing-xl);
+}
+
+.archive-header-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-xs);
+  display: block;
+}
+
+.archive-header-subtitle {
+  max-width: 600px;
+}
+
+/* Security notice block */
+.archive-alert-box {
+  border: 1px solid var(--color-red);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg) var(--spacing-xl);
+  background-color: rgba(201, 43, 47, 0.05);
+  margin-bottom: var(--spacing-xxl);
+}
+
+.archive-alert-title {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--spacing-xs);
+}
+
+.archive-alert-desc {
+  color: var(--color-gray-medium);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+/* Products listing section */
+.archive-products-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.archive-section-title {
+  font-size: 0.75rem;
+  color: var(--color-gray-medium);
+  margin-bottom: var(--spacing-lg);
+  letter-spacing: 0.1em;
+}
+
+.archive-empty {
+  padding: var(--spacing-xxl) var(--spacing-lg);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-lg);
+  max-width: 500px;
+  margin: 0 auto;
+}

@@ -1,0 +1,114 @@
+.drops-section {
+  background-color: var(--color-black);
+  border-top: 1px solid var(--color-glass-border);
+  border-bottom: 1px solid var(--color-glass-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.drops-header-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--spacing-xxl);
+}
+
+.drops-header-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-xs);
+  display: block;
+}
+
+.drops-header-title {
+  max-width: 600px;
+}
+
+/* Nav arrows style */
+.drops-header-right {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.drops-nav-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-glass-border);
+  background-color: var(--color-black-light);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.drops-nav-btn:hover:not(.drops-nav-disabled) {
+  background-color: var(--color-white);
+  color: var(--color-black-pure);
+  border-color: var(--color-white);
+}
+
+.drops-nav-disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+/* Carousel Outer & Scrollable logic */
+.drops-carousel-outer {
+  margin: 0 calc(var(--spacing-lg) * -1);
+  padding: 0 var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+  .drops-carousel-outer {
+    margin: 0 calc(var(--spacing-md) * -1);
+    padding: 0 var(--spacing-md);
+  }
+}
+
+.drops-carousel-list {
+  display: flex;
+  gap: var(--spacing-lg);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: var(--spacing-md) 0 var(--spacing-xl);
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Hide for Firefox */
+}
+
+.drops-carousel-list::-webkit-scrollbar {
+  display: none; /* Hide for Chrome / Safari */
+}
+
+.drops-carousel-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 640px) {
+  .drops-carousel-card {
+    flex: 0 0 320px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .drops-carousel-card {
+    flex: 0 0 340px;
+  }
+}
+
+/* Mobile swipe label styling */
+.drops-mobile-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--spacing-md);
+}
+
+.drops-mobile-label {
+  font-size: 0.65rem;
+  color: var(--color-gray-medium);
+  display: flex;
+  align-items: center;
+}

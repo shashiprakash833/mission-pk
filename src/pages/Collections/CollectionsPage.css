@@ -1,0 +1,214 @@
+.collections-page-root {
+  background-color: var(--color-black);
+}
+
+/* Specific capsule hero banner */
+.capsule-banner {
+  position: relative;
+  width: 100vw;
+  height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: var(--spacing-xxl);
+  overflow: hidden;
+  background-color: var(--color-black-pure);
+}
+
+.capsule-banner-darkener {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(8, 8, 8, 0.2) 0%, rgba(8, 8, 8, 0.8) 100%);
+  z-index: 2;
+}
+
+.capsule-banner-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.capsule-banner-content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+.capsule-banner-year {
+  font-size: 0.8rem;
+  color: var(--color-gray-medium);
+  letter-spacing: 0.1em;
+}
+
+.capsule-banner-title {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
+  color: var(--color-white);
+  margin-top: var(--spacing-xs);
+  margin-bottom: var(--spacing-xs);
+}
+
+.capsule-banner-tag {
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+}
+
+/* Capsule detail description split row */
+.capsule-info-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-glass-border);
+  padding-bottom: var(--spacing-xxl);
+  margin-bottom: var(--spacing-xxl);
+}
+
+@media (min-width: 768px) {
+  .capsule-info-row {
+    grid-template-columns: 4fr 8fr;
+    gap: var(--spacing-xxl);
+  }
+}
+
+.capsule-statement-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.capsule-statement-desc {
+  color: var(--color-gray-medium);
+  margin-bottom: var(--spacing-lg);
+}
+
+.capsule-return-link {
+  font-size: 0.75rem;
+  color: var(--color-white);
+  transition: color var(--transition-fast);
+}
+
+.capsule-return-link:hover {
+  color: var(--color-red);
+}
+
+/* Products in capsule list */
+.capsule-products-header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.capsule-empty {
+  padding: var(--spacing-xxl) var(--spacing-lg);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-lg);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* MASTER COLLECTIONS INDEX VIEW */
+.collections-index-header {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.collections-index-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-xs);
+  display: block;
+}
+
+.collections-index-subtitle {
+  max-width: 600px;
+}
+
+.collections-index-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xl);
+}
+
+@media (min-width: 1024px) {
+  .collections-index-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.collections-index-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-glass-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.col-index-img-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+
+.col-index-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.collections-index-card:hover .col-index-img {
+  transform: scale(1.04);
+}
+
+.col-index-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(8, 8, 8, 0) 0%, rgba(8, 8, 8, 0.4) 100%);
+}
+
+.col-index-details {
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.col-index-year {
+  font-size: 0.65rem;
+  color: var(--color-gray-medium);
+  margin-bottom: 2px;
+}
+
+.col-index-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-xs);
+}
+
+.col-index-tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--spacing-sm);
+  display: block;
+}
+
+.col-index-desc {
+  font-size: 0.85rem;
+  color: var(--color-gray-medium);
+  line-height: 1.5;
+  font-weight: 300;
+  margin-bottom: var(--spacing-lg);
+  flex-grow: 1;
+}
+
+.col-index-btn {
+  width: 100%;
+}

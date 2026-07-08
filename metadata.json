@@ -1,0 +1,6 @@
+{
+  "name": "Streetwear Archive",
+  "description": "A premium minimal luxury streetwear e-commerce boutique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

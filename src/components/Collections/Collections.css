@@ -1,0 +1,196 @@
+.collections-section {
+  background-color: var(--color-black-pure);
+}
+
+.collections-header-block {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.collections-header-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-xs);
+}
+
+.collections-header-title {
+  margin-bottom: var(--spacing-sm);
+}
+
+.collections-bento-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+}
+
+@media (min-width: 1024px) {
+  .collections-bento-grid {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(2, 350px);
+    gap: var(--spacing-xl);
+  }
+
+  .col-grid-item-1 {
+    grid-column: span 7;
+    grid-row: span 1;
+  }
+
+  .col-grid-item-2 {
+    grid-column: span 5;
+    grid-row: span 2;
+  }
+
+  .col-grid-item-3 {
+    grid-column: span 7;
+    grid-row: span 1;
+  }
+}
+
+.collections-card-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-glass-border);
+  background-color: var(--color-black-light);
+  height: 100%;
+}
+
+.collections-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+@media (min-width: 1024px) {
+  .col-grid-item-2 .collections-card-link {
+    flex-direction: column;
+  }
+  
+  .col-grid-item-1 .collections-card-link,
+  .col-grid-item-3 .collections-card-link {
+    flex-direction: row;
+  }
+}
+
+.collections-img-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .col-grid-item-1 .collections-img-container,
+  .col-grid-item-3 .collections-img-container {
+    width: 45%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  
+  .col-grid-item-2 .collections-img-container {
+    height: 40%;
+    aspect-ratio: auto;
+  }
+}
+
+.collections-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.collections-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(8, 8, 8, 0.1) 0%, rgba(8, 8, 8, 0.6) 100%);
+  z-index: 2;
+  transition: background var(--transition-normal);
+}
+
+/* Card details container */
+.collections-card-details {
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+@media (min-width: 1024px) {
+  .col-grid-item-1 .collections-card-details,
+  .col-grid-item-3 .collections-card-details {
+    width: 55%;
+  }
+}
+
+.collections-card-upper {
+  margin-bottom: var(--spacing-md);
+}
+
+.collections-card-year {
+  font-size: 0.65rem;
+  color: var(--color-gray-medium);
+}
+
+.collections-card-name {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-top: var(--spacing-xs);
+  letter-spacing: -0.02em;
+}
+
+.collections-card-tag {
+  font-size: 0.65rem;
+  color: var(--color-red);
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-sm);
+}
+
+.collections-card-desc {
+  color: var(--color-gray-medium);
+  margin-bottom: var(--spacing-lg);
+  font-weight: 300;
+  font-size: 0.85rem;
+}
+
+.collections-card-cta {
+  font-size: 0.75rem;
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.collections-card-wrapper:hover .collections-card-image {
+  transform: scale(1.04);
+}
+
+.collections-card-wrapper:hover .collections-card-cta {
+  color: var(--color-red);
+  gap: var(--spacing-md);
+}
+
+.collections-card-wrapper:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Mobile responsive fixes */
+@media (max-width: 768px) {
+  .collections-card-details {
+    padding: var(--spacing-lg);
+  }
+  .collections-card-name {
+    font-size: 1.25rem;
+  }
+  .collections-card-desc {
+    font-size: 0.8rem;
+    margin-bottom: var(--spacing-md);
+  }
+}
